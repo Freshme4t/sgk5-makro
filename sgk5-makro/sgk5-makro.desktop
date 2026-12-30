@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=SGK5 Makrotasten
+Comment=Makrotasten der Sharkoon SKILLER SGK5 belegen
+Exec=/usr/local/bin/sgk5-makro gui
+Icon=input-keyboard
+Categories=Settings;HardwareSettings;

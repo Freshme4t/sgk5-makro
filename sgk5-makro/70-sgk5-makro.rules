@@ -1,0 +1,5 @@
+# Sharkoon SKILLER SGK5: Zugriff fuer den angemeldeten Benutzer, nur auf die Konfigurations-Schnittstelle (USB-Interface 1).
+# Interface 0 liefert die normalen Tastendruecke und bleibt gesperrt. Zwei Regeln, weil alle ATTRS einer Regel
+# zum selben Elterngeraet gehoeren muessen (ID am USB-Geraet, Nummer am Interface).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1017", ATTRS{idProduct}=="a002", ENV{SGK5_MAKRO}="1"
+SUBSYSTEM=="hidraw", ENV{SGK5_MAKRO}=="1", ATTRS{bInterfaceNumber}=="01", TAG+="uaccess"
